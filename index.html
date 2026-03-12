@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="resources/jquery-3.6.0.js"></script>
+    <script>
+        if (!window.jQuery)
+        {document.write('<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"><\/script>');}
+    </script>
+    <script src="resources/jquery.validate.min.js"></script>
+    <script>$(document).ready(function() {$("#summary").css("color", "blue");});</script>
+</head>
+<body>
+    <h1>Common Uses of jQuery</h1>
+    <p id="summary">jQuery is a fast, small, and feature-rich JavaScript library that is used for things like DOM manipulation, event handling, and AJAX calls.</p>
+<form id="contactForm">
+    <div>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+
+    <div>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+
+    <div>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+    </div>
+
+    <input type="submit" value="Submit">
+</form>
+    <script>$(document).ready(function() {$("#contactForm").validate();});</script>
+</body>
+</html>
